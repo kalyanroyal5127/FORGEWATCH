@@ -381,8 +381,8 @@ def report_pdf():
         stats=[dict(r) for r in db.execute('SELECT machine_id,COUNT(*) samples,ROUND(AVG(vibration),2) vibration,ROUND(AVG(temperature),2) temperature,ROUND(AVG(current),2) current,SUM(CASE WHEN condition!=\'Normal\' THEN 1 ELSE 0 END) faults FROM readings GROUP BY machine_id')]
         fault_rows=[dict(r) for r in db.execute('SELECT timestamp,machine_id,condition,severity,status FROM alerts ORDER BY id DESC LIMIT 30')]
     buffer=io.BytesIO(); pdf=canvas.Canvas(buffer,pagesize=letter); width,height=letter
-    pdf.setTitle('Machine Learning-Based Fault Detection and Prediction System')
-    pdf.drawString(45,height-45,'MACHINE LEARNING-BASED FAULT DETECTION AND PREDICTION SYSTEM')
+    pdf.setTitle('Machine Learning-Based Fault Classification and Prediction System')
+    pdf.drawString(45,height-45,'MACHINE LEARNING-BASED Fault Classification AND PREDICTION SYSTEM')
     pdf.drawString(45,height-65,'SIMULATED MACHINE CONDITION REPORT')
     pdf.drawString(45,height-80,f"Generated {__import__('datetime').datetime.now().isoformat(timespec='minutes')} · Not industrial validation")
     y=height-112

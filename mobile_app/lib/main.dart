@@ -27,7 +27,8 @@ class _ForgeWatchAppState extends State<ForgeWatchApp> {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'Machine Learning-Based Fault Detection and Prediction System',
+        title:
+            'Machine Learning-Based Fault Classification and Prediction System',
         debugShowCheckedModeBanner: false,
         theme: ForgeTheme.dark,
         home: _api == null || _user == null

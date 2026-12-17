@@ -109,7 +109,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                               color: ForgeColors.cyan),
                                           const SizedBox(height: 12),
                                           const Text(
-                                              'MACHINE LEARNING-BASED\nFAULT DETECTION AND\nPREDICTION SYSTEM',
+                                              'MACHINE LEARNING-BASED\nFault Classification AND\nPREDICTION SYSTEM',
                                               textAlign: TextAlign.center,
                                               style: TextStyle(
                                                   fontWeight: FontWeight.w900,

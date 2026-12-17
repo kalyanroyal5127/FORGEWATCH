@@ -32,7 +32,7 @@ class FeatureScreen extends StatelessWidget {
   Widget build(BuildContext context) => switch (page) {
         'Overview' => _overview(context),
         'Live Monitoring' => _live(),
-        'AI Fault Detection' => _ai(),
+        'AI Fault Classification' => _ai(),
         'Predictive Analysis' => _predictive(),
         '3D Digital Twin' => _TwinPage(machines: machines),
         'Simulation Control' => _SimulationPage(
@@ -140,7 +140,8 @@ class FeatureScreen extends StatelessWidget {
       ]);
 
   Widget _ai() => _scroll([
-        _pageHeader('PLANT OPERATIONS / AI ANALYSIS', 'AI fault detection'),
+        _pageHeader(
+            'PLANT OPERATIONS / AI ANALYSIS', 'AI Fault Classification'),
         const ForgePanel(
             title: 'Model output',
             subtitle:

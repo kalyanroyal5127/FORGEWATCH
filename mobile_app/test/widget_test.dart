@@ -6,7 +6,7 @@ void main() {
     await tester.pumpWidget(const ForgeWatchApp());
     expect(
         find.text(
-            'MACHINE LEARNING-BASED\nFAULT DETECTION AND\nPREDICTION SYSTEM'),
+            'MACHINE LEARNING-BASED\nFault Classification AND\nPREDICTION SYSTEM'),
         findsOneWidget);
     expect(find.text('FORGEWATCH  /  INTELLIGENT MACHINE MONITORING'),
         findsOneWidget);

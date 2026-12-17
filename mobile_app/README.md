@@ -27,7 +27,7 @@ Use a private LAN address that is reachable from your phone, and allow the Flask
 
 ## Screens and API data
 
-The dashboard includes Overview, Live Monitoring, AI Fault Detection, Predictive Analysis, 3D Digital Twin, Simulation Control, Machine Comparison, Maintenance, Performance Analytics, Alerts, Notifications, Reports, and Profile. All values, ML classes, confidence, anomaly information, forecasts, remaining-useful-life estimates, alerts, maintenance, and analytics are fetched from Flask endpoints. Estimates retain the backend's simulated-data disclaimers.
+The dashboard includes Overview, Live Monitoring, AI Fault Classification, Predictive Analysis, 3D Digital Twin, Simulation Control, Machine Comparison, Maintenance, Performance Analytics, Alerts, Notifications, Reports, and Profile. All values, ML classes, confidence, anomaly information, forecasts, remaining-useful-life estimates, alerts, maintenance, and analytics are fetched from Flask endpoints. Estimates retain the backend's simulated-data disclaimers.
 
 Login and registration use `/api/auth/login` and `/api/auth/register`. Bearer tokens are stored with `flutter_secure_storage` and sent to authenticated API routes. API errors include offline, timeout, expired-session, and server responses. Admin/Engineer controls are hidden or disabled in the UI and still enforced by the API.
 

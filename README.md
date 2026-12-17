@@ -1,4 +1,4 @@
-﻿# Machine Learning-Based Fault Detection and Prediction System
+﻿# Machine Learning-Based Fault Classification and Prediction System
 
 A software-only industrial machine monitoring demonstration. Python will generate simulated vibration, temperature, and current readings. No physical sensors, microcontrollers, or other hardware are required.
 
@@ -56,10 +56,10 @@ From the project root, start the backend (which serves the web dashboard and API
 
 ```powershell
 .\venv\Scripts\Activate.ps1
-python -m backend.app
+python -m backend.app`
 ```
 
-Open `http://127.0.0.1:5000/login` to sign in. After authentication, the dashboard is available at `http://127.0.0.1:5000/` or `/overview`. Signed-out visitors to either dashboard route are redirected to the login page. The API is available under `/api/`. All readings used for the demonstration are simulated.
+Open http://127.0.0.1:5000/login` to sign in. After authentication, the dashboard is available at `http://127.0.0.1:5000/` or `/overview`. Signed-out visitors to either dashboard route are redirected to the login page. The API is available under `/api/`. All readings used for the demonstration are simulated.
 
 Run the Android app in a second PowerShell terminal:
 

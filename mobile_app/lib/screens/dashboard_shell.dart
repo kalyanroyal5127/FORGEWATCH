@@ -22,7 +22,7 @@ class _DashboardShellState extends State<DashboardShell> {
   static const _pages = <String>[
     'Overview',
     'Live Monitoring',
-    'AI Fault Detection',
+    'AI Fault Classification',
     'Predictive Analysis',
     '3D Digital Twin',
     'Simulation Control',
@@ -125,7 +125,7 @@ class _DashboardShellState extends State<DashboardShell> {
     final bottomPages = [
       'Overview',
       'Live Monitoring',
-      'AI Fault Detection',
+      'AI Fault Classification',
       'Alerts',
       'Profile'
     ];
